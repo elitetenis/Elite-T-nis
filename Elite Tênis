@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Elite Tênis</title>
+<style>
+
+body{
+font-family: Arial;
+margin:0;
+background:#0a4fbf;
+color:white;
+}
+
+header{
+background:#083a8c;
+padding:20px;
+text-align:center;
+}
+
+h1{
+margin:0;
+}
+
+.catalogo{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+padding:20px;
+}
+
+.produto{
+background:white;
+color:black;
+width:200px;
+margin:10px;
+padding:10px;
+border-radius:10px;
+text-align:center;
+}
+
+.produto img{
+width:100%;
+border-radius:10px;
+}
+
+.botao{
+background:#25D366;
+color:white;
+padding:10px;
+display:inline-block;
+margin-top:10px;
+border-radius:5px;
+text-decoration:none;
+}
+
+footer{
+text-align:center;
+padding:20px;
+background:#083a8c;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>ELITE TÊNIS</h1>
+<p>Os melhores tênis das melhores marcas</p>
+</header>
+
+<section class="catalogo">
+
+<div class="produto">
+<img src="tenis1.jpg">
+<h3>Nike Air Force</h3>
+<p>R$ 249,90</p>
+<a class="botao" href="https://wa.me/5511999999999">Comprar</a>
+</div>
+
+<div class="produto">
+<img src="tenis2.jpg">
+<h3>Adidas Campus</h3>
+<p>R$ 239,90</p>
+<a class="botao" href="https://wa.me/5511999999999">Comprar</a>
+</div>
+
+<div class="produto">
+<img src="tenis3.jpg">
+<h3>Nike Dunk</h3>
+<p>R$ 259,90</p>
+<a class="botao" href="https://wa.me/5511999999999">Comprar</a>
+</div>
+
+</section>
+
+<footer>
+<p>Elite Tênis ©️ 2026</p>
+</footer>
+
+</body>
+</html>
